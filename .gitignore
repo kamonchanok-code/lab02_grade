@@ -46,3 +46,11 @@ app.*.map.json
 
 # Widget Preview related
 .widget_preview/
+
+android/
+ios/
+web/
+build/
+.dart_tool/
+pubspec.lock
+*.zip
